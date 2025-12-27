@@ -4,6 +4,7 @@ import { getAuthors, getPostsByAuthorId } from "../../services/blogService";
 import { Loader } from "../loader.component/loader.component";
 import styles from "./authors.module.css";
 
+
 export const AuthorsComponent = () => {
   const [authors, setAuthors] = useState([]);
   const [isLoaded, setIsLoaded] = useState(false);

@@ -79,15 +79,15 @@
     }
 
     .title {
-        font-size: 16px; /* зменшуємо заголовок */
+        font-size: 16px; 
     }
 
   .name {
-    font-size: 13px; /* зменшуємо ім'я автора */
+    font-size: 13px; 
   }
 
   .email {
-    font-size: 10px; /* зменшуємо email */
+    font-size: 10px;
   }
 
     }
